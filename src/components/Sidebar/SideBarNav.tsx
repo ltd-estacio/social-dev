@@ -1,7 +1,7 @@
 import { Stack } from '@chakra-ui/react'
 import { 
     RiBarChart2Line, 
-    RiBookmarkLine, 
+    RiCodeBoxLine, 
     RiContactsLine, 
     RiDashboardLine, 
     RiNotification3Line, 
@@ -32,7 +32,7 @@ export const SideBarNav = () => {
                 <NavLink icon={RiContactsLine} content='Conexões' path='/contacts' />
                 <NavLink icon={RiNotification3Line} content='Notificações' path='/notifications' />
                 <NavLink icon={RiQuestionAnswerLine} content='Mensagens' path='/messages' />
-                <NavLink icon={RiBookmarkLine} content='Itens salvos' path='/bookmarked' />
+                <NavLink icon={RiCodeBoxLine} content='Dev Chat' path='/dev-chat' />
                 <NavLink icon={RiRoadMapLine} content='Guia de Carreira' path='/career-guide' />
             </NavSection>
 

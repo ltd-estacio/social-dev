@@ -1,6 +1,6 @@
 import { Switch, Route} from 'react-router-dom';
 import { Analytics } from '../pages/Analytics';
-import { Bookmarkeds } from '../pages/Bookmarkeds';
+import { DevChat } from '../pages/DevChat';
 import { CareerGuide } from '../pages/CareerGuide';
 import { Configurations } from '../pages/Configurations';
 import { Contacts } from '../pages/Contacts';
@@ -18,7 +18,7 @@ export const App = () => {
             <Route path="/contacts" component={Contacts}/>
             <Route path="/notifications" component={Notifications}/>
             <Route path="/messages" component={Messages}/>
-            <Route path="/bookmarked" component={Bookmarkeds}/>
+            <Route path="/dev-chat" component={DevChat}/>
             <Route path="/configurations" component={Configurations}/>
             <Route path="/help" component={Help}/>
             <Route path="/analytics" component={Analytics}/>
