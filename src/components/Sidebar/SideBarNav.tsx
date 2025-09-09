@@ -8,7 +8,8 @@ import {
     RiQuestionAnswerLine, 
     RiQuestionLine, 
     RiSettings4Line, 
-    RiLogoutBoxLine 
+    RiLogoutBoxLine,
+    RiRoadMapLine 
 } from 'react-icons/ri'
 
 import { useAuth } from '../../hooks/useAuth'
@@ -30,6 +31,7 @@ export const SideBarNav = () => {
                 <NavLink icon={RiNotification3Line} content='Notificações' path='/notifications' />
                 <NavLink icon={RiQuestionAnswerLine} content='Mensagens' path='/messages' />
                 <NavLink icon={RiBookmarkLine} content='Itens salvos' path='/bookmarked' />
+                <NavLink icon={RiRoadMapLine} content='Guia de Carreira' path='/career-guide' />
             </NavSection>
 
             <NavSection title='PRIVADO'>

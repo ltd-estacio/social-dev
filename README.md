@@ -27,6 +27,7 @@ SocialDev é uma plataforma social completa projetada especialmente para a comun
 - 🔔 **Central de Notificações** - Mantenha-se atualizado com todas as interações
 - 🔍 **Busca de Usuários** - Encontre e conecte com outros profissionais
 - 🎨 **Interface Responsiva** - Experiência perfeita em qualquer dispositivo
+- 🆘 **Central de Ajuda Completa** - Suporte abrangente com canais de comunicação e envio de email
 
 ## 🚀 Tecnologias e Arquitetura
 
@@ -137,6 +138,14 @@ yarn build
 - Central organizada por tipo
 - Marcação de lidas/não lidas
 - Limpeza automática de notificações antigas
+
+### 🆘 Central de Ajuda
+- **Visão geral da plataforma** com estatísticas em tempo real
+- **FAQ interativo** com categorização e busca
+- **Canais de comunicação** (LinkedIn, GitHub, Discord, Gmail, WhatsApp)
+- **Formulário de contato** com integração EmailJS
+- **Interface elegante** com animações e design responsivo
+- **Envio de emails** para suporte técnico e feedback
 
 ## 🏗️ Arquitetura do Projeto
 
