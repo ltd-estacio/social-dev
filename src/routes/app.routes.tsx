@@ -8,11 +8,13 @@ import { Dashboard } from '../pages/Dashboard';
 import { Help } from '../pages/Help';
 import { Messages } from '../pages/Mensagens';
 import { Notifications } from '../pages/Notifications';
+import { Profile } from '../pages/Profile';
 
 export const App = () => {
     return (
         <Switch>
             <Route path="/" component={Dashboard} exact/>
+            <Route path="/profile/:userId?" component={Profile}/>
             <Route path="/contacts" component={Contacts}/>
             <Route path="/notifications" component={Notifications}/>
             <Route path="/messages" component={Messages}/>
