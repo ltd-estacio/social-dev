@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generate SocialDev Logo</title>
+</head>
+<body>
+    <canvas id="logoCanvas" width="400" height="400" style="border: 1px solid #ccc;"></canvas>
+    <br><br>
+    <button onclick="downloadLogo()">Download Logo</button>
+    
+    <script>
+        const canvas = document.getElementById('logoCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Background
+        ctx.fillStyle = '#ED8936'; // Orange theme from the project
+        ctx.fillRect(0, 0, 400, 400);
+        
+        // Add gradient effect
+        const gradient = ctx.createLinearGradient(0, 0, 400, 400);
+        gradient.addColorStop(0, '#ED8936');
+        gradient.addColorStop(1, '#C05621');
+        ctx.fillStyle = gradient;
+        ctx.fillRect(0, 0, 400, 400);
+        
+        // Text "SD"
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = 'bold 200px Arial, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('SD', 200, 200);
+        
+        // Add shadow effect
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.3)';
+        ctx.shadowBlur = 10;
+        ctx.shadowOffsetX = 5;
+        ctx.shadowOffsetY = 5;
+        
+        // Redraw text with shadow
+        ctx.fillText('SD', 200, 200);
+        
+        function downloadLogo() {
+            const link = document.createElement('a');
+            link.download = 'logo.png';
+            link.href = canvas.toDataURL();
+            link.click();
+        }
+        
+        // Auto download after 1 second
+        setTimeout(() => {
+            downloadLogo();
+        }, 1000);
+    </script>
+</body>
+</html>
