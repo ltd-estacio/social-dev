@@ -1,5 +1,7 @@
+# 🌟 SocialDev - Social Network for Developers
+
 <div align="center">
-  <img src="public/assets/logo.png" alt="SocialDev Logo" width="900" height="300">
+  <img src="public/assets/social-dev.jpg" alt="SocialDev Logo" width="900" height="300">
   
   <p align="center">
     <strong>Uma rede social completa para desenvolvedores, designers e estudantes</strong>
